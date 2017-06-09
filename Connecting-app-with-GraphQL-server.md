@@ -1,6 +1,3 @@
-
-# GraphQL
-
 This project is using [GraphQL](http://graphql.org/) client [Apollo](http://dev.apollodata.com/react/) to fetch data from server \(simple database on [graph.cool](/graph.cool)\).
 
 ## Installation
